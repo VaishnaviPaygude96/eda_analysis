@@ -1,0 +1,707 @@
+{
+  "source_file": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\raw\\ecommerce-transactions-raw.csv",
+  "file_size_bytes": 515319234,
+  "file_size_MB_decimal": 515.319234,
+  "file_size_MiB_binary": 491.4467182159424,
+  "raw_rows": 2030000,
+  "raw_column_count": 30,
+  "expected_column_count": 30,
+  "missing_expected_columns": [],
+  "extra_columns": [],
+  "duplicate_transaction_ids": 30000,
+  "duplicate_transaction_id_pct_of_rows": 1.477832512315271,
+  "transaction_id_nulls": 0,
+  "unique_non_null_transaction_ids": 2000000,
+  "raw_null_counts": {
+    "transaction_id": 0,
+    "user_id": 0,
+    "product_id": 0,
+    "product_category": 0,
+    "sub_category": 0,
+    "product_price": 0,
+    "discount_percent": 0,
+    "final_price": 0,
+    "quantity": 0,
+    "transaction_date": 0,
+    "payment_mode": 338420,
+    "order_status": 0,
+    "delivery_date": 405875,
+    "delivery_days": 405875,
+    "return_flag": 0,
+    "return_reason": 1725017,
+    "return_date": 1725017,
+    "seller_rating": 203413,
+    "customer_rating": 203413,
+    "buyer_state": 0,
+    "seller_state": 0,
+    "customer_segment": 0,
+    "gst_amount": 0,
+    "shipping_cost": 20377,
+    "refund_amount": 1725017,
+    "device_type": 0,
+    "browser_type": 0,
+    "session_duration_min": 0,
+    "has_reviews": 0,
+    "loyalty_member": 678474
+  },
+  "raw_missing_pct": {
+    "transaction_id": 0.0,
+    "user_id": 0.0,
+    "product_id": 0.0,
+    "product_category": 0.0,
+    "sub_category": 0.0,
+    "product_price": 0.0,
+    "discount_percent": 0.0,
+    "final_price": 0.0,
+    "quantity": 0.0,
+    "transaction_date": 0.0,
+    "payment_mode": 16.670935960591134,
+    "order_status": 0.0,
+    "delivery_date": 19.993842364532018,
+    "delivery_days": 19.993842364532018,
+    "return_flag": 0.0,
+    "return_reason": 84.97620689655172,
+    "return_date": 84.97620689655172,
+    "seller_rating": 10.020344827586207,
+    "customer_rating": 10.020344827586207,
+    "buyer_state": 0.0,
+    "seller_state": 0.0,
+    "customer_segment": 0.0,
+    "gst_amount": 0.0,
+    "shipping_cost": 1.0037931034482759,
+    "refund_amount": 84.97620689655172,
+    "device_type": 0.0,
+    "browser_type": 0.0,
+    "session_duration_min": 0.0,
+    "has_reviews": 0.0,
+    "loyalty_member": 33.42236453201971
+  },
+  "numeric_stats": {
+    "user_id": {
+      "min": 10000.0,
+      "max": 499999.0,
+      "non_null": 2030000
+    },
+    "product_price": {
+      "min": 500.00304453215625,
+      "max": 75484.83292022003,
+      "non_null": 2030000
+    },
+    "discount_percent": {
+      "min": -10.0,
+      "max": 120.0,
+      "non_null": 2030000
+    },
+    "final_price": {
+      "min": -13422.872684204101,
+      "max": 66330.36590428396,
+      "non_null": 2030000
+    },
+    "quantity": {
+      "min": 1.0,
+      "max": 11.0,
+      "non_null": 2030000
+    },
+    "delivery_days": {
+      "min": 3.0,
+      "max": 15.0,
+      "non_null": 1624125
+    },
+    "return_flag": {
+      "min": 0.0,
+      "max": 1.0,
+      "non_null": 2030000
+    },
+    "seller_rating": {
+      "min": 1.0,
+      "max": 5.0,
+      "non_null": 1826587
+    },
+    "customer_rating": {
+      "min": 1.0,
+      "max": 5.0,
+      "non_null": 1826587
+    },
+    "gst_amount": {
+      "min": -6446.584993815113,
+      "max": 40518.44159882787,
+      "non_null": 2030000
+    },
+    "shipping_cost": {
+      "min": -99.99680582209459,
+      "max": 0.0,
+      "non_null": 2009623
+    },
+    "refund_amount": {
+      "min": -45940.96396255928,
+      "max": 225783.75939536007,
+      "non_null": 304983
+    },
+    "session_duration_min": {
+      "min": 9.394045557065067e-06,
+      "max": 217.19392787387972,
+      "non_null": 2030000
+    },
+    "has_reviews": {
+      "min": 0.0,
+      "max": 1.0,
+      "non_null": 2030000
+    }
+  },
+  "date_stats": {
+    "transaction_date": {
+      "min": "2022-01-01",
+      "max": "2024-12-31",
+      "nonempty": 2030000,
+      "parse_failures": 0
+    },
+    "delivery_date": {
+      "min": "2021-12-30",
+      "max": "2025-01-15",
+      "nonempty": 1624125,
+      "parse_failures": 0
+    },
+    "return_date": {
+      "min": "2022-01-04",
+      "max": "2025-01-30",
+      "nonempty": 304983,
+      "parse_failures": 0
+    }
+  },
+  "categorical_distinct_values": {
+    "product_category": [
+      "Beauty",
+      "Books",
+      "Clothing",
+      "Electronics",
+      "Furniture",
+      "Groceries",
+      "Home",
+      "Sports"
+    ],
+    "sub_category": [
+      "Accessories",
+      "Bedding",
+      "Bedroom",
+      "Beverages",
+      "Comics",
+      "Cycling",
+      "Decor",
+      "Educational",
+      "Fiction",
+      "Footwear",
+      "Fragrances",
+      "Furniture",
+      "Gym",
+      "Hair",
+      "Kids",
+      "Kitchen",
+      "Laptop",
+      "Lighting",
+      "Living Room",
+      "Makeup",
+      "Men",
+      "Mobile",
+      "Non-Fiction",
+      "Office",
+      "Outdoor",
+      "Self-Help",
+      "Skincare",
+      "Smartwatch",
+      "Snacks",
+      "Spices",
+      "Staples",
+      "Storage",
+      "Tablet",
+      "Team Sports",
+      "Vegetables",
+      "Water Sports",
+      "Wellness",
+      "Women"
+    ],
+    "payment_mode": [
+      "COD",
+      "Card",
+      "Net Banking",
+      "UPI",
+      "Wallet"
+    ],
+    "order_status": [
+      "Cancelled",
+      "Completed",
+      "Pending",
+      "Returned"
+    ],
+    "return_reason": [
+      "Better Price Found",
+      "Changed Mind",
+      "Defective",
+      "Quality Issue",
+      "Size Mismatch",
+      "Wrong Item"
+    ],
+    "buyer_state": [
+      "AP",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "MH",
+      "MP",
+      "Others",
+      "PN",
+      "RJ",
+      "TN",
+      "UP",
+      "WB"
+    ],
+    "seller_state": [
+      "AP",
+      "DL",
+      "GJ",
+      "HR",
+      "KA",
+      "MH",
+      "MP",
+      "Others",
+      "PN",
+      "RJ",
+      "TN",
+      "UP",
+      "WB"
+    ],
+    "customer_segment": [
+      "Basic",
+      "Premium",
+      "Standard"
+    ],
+    "device_type": [
+      "Desktop",
+      "Mobile",
+      "Tablet"
+    ],
+    "browser_type": [
+      "Chrome",
+      "Edge",
+      "Firefox",
+      "Opera",
+      "Safari"
+    ],
+    "loyalty_member": [
+      "No",
+      "Yes"
+    ],
+    "return_flag": [
+      "0",
+      "1"
+    ],
+    "has_reviews": [
+      "0",
+      "1"
+    ]
+  },
+  "transaction_id_format_mismatch_count": 0,
+  "product_id_format_mismatch_count": 0,
+  "category_subcategory_distinct_pair_count": 40,
+  "subcategories_per_category": {
+    "Beauty": 5,
+    "Books": 5,
+    "Clothing": 5,
+    "Electronics": 5,
+    "Furniture": 5,
+    "Groceries": 5,
+    "Home": 5,
+    "Sports": 5
+  },
+  "raw_anomalies": {
+    "transaction_id_blank": 0,
+    "product_id_blank": 0,
+    "return_flag_unrecognized_encoding": 0,
+    "negative_user_id": 0,
+    "product_price_negative": 0,
+    "product_price_zero": 0,
+    "product_price_below_500": 0,
+    "product_price_over_50000": 111,
+    "product_price_over_200000": 0,
+    "product_price_over_500000": 0,
+    "discount_negative": 96664,
+    "discount_over_100": 96804,
+    "discount_missing": 0,
+    "final_price_formula_mismatch_gt_0_01": 101530,
+    "quantity_zero": 0,
+    "quantity_negative": 0,
+    "quantity_over_100": 0,
+    "seller_rating_outside_1_5": 0,
+    "customer_rating_outside_1_5": 0,
+    "gst_negative": 92048,
+    "gst_zero": 0,
+    "gst_formula_mismatch_gt_0_01_using_inferred_category_rates": 0,
+    "shipping_negative": 10165,
+    "shipping_over_500": 0,
+    "shipping_zero_when_order_value_under_500": 252888,
+    "delivery_days_formula_mismatch_gt_0_01": 32714,
+    "refund_negative": 13914,
+    "refund_mismatch_gt_0_01_on_returns": 0,
+    "delivery_days_negative": 0,
+    "shipping_zero": 1999458,
+    "shipping_nonzero_when_order_value_over_500": 0,
+    "shipping_outside_50_200_when_order_value_under_500": 0,
+    "session_over_300": 0,
+    "session_over_600": 0,
+    "session_over_1200": 0,
+    "order_status_return_flag_conflicts": 660212,
+    "return_reason_present_on_nonreturn": 0,
+    "return_date_before_transaction": 0,
+    "delivery_before_transaction": 32714,
+    "delivery_date_missing": 405875,
+    "delivery_date_parse_failures": 0
+  },
+  "detected_dtypes_first_chunk": {
+    "transaction_id": "str",
+    "user_id": "int64",
+    "product_id": "str",
+    "product_category": "str",
+    "sub_category": "str",
+    "product_price": "float64",
+    "discount_percent": "int64",
+    "final_price": "float64",
+    "quantity": "int64",
+    "transaction_date": "str",
+    "payment_mode": "str",
+    "order_status": "str",
+    "delivery_date": "str",
+    "delivery_days": "float64",
+    "return_flag": "int64",
+    "return_reason": "str",
+    "return_date": "str",
+    "seller_rating": "float64",
+    "customer_rating": "float64",
+    "buyer_state": "str",
+    "seller_state": "str",
+    "customer_segment": "str",
+    "gst_amount": "float64",
+    "shipping_cost": "float64",
+    "refund_amount": "float64",
+    "device_type": "str",
+    "browser_type": "str",
+    "session_duration_min": "float64",
+    "has_reviews": "int64",
+    "loyalty_member": "str"
+  },
+  "description_claim_audit": [
+    {
+      "description_claim": "File size ~300 MB",
+      "observed_field": "File size",
+      "observed_value": 515.319234,
+      "expected_or_tolerance": "250-350 MB expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "~2M rows",
+      "observed_field": "Raw rows",
+      "observed_value": 2030000,
+      "expected_or_tolerance": "1.8M-2.2M expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "30 original columns",
+      "observed_field": "Column count",
+      "observed_value": 30,
+      "expected_or_tolerance": "Exactly 30 expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Transaction ID duplicates ~1.5%",
+      "observed_field": "Duplicate rows %",
+      "observed_value": 1.477832512315271,
+      "expected_or_tolerance": "1.0%-2.0% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Transaction ID NULLs ~5%",
+      "observed_field": "transaction_id missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "4%-6% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Transaction ID format",
+      "observed_field": "transaction_id_format_bad",
+      "observed_value": 0,
+      "expected_or_tolerance": "0 invalid non-null IDs expected for TXN_ prefix",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Product ID format",
+      "observed_field": "product_id_format_bad",
+      "observed_value": 0,
+      "expected_or_tolerance": "0 invalid non-null IDs expected for PID_ prefix",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Sub-category cardinality",
+      "observed_field": "subcategories_by_category",
+      "observed_value": {
+        "Beauty": 5,
+        "Books": 5,
+        "Clothing": 5,
+        "Electronics": 5,
+        "Furniture": 5,
+        "Groceries": 5,
+        "Home": 5,
+        "Sports": 5
+      },
+      "expected_or_tolerance": "Expected ~5 distinct sub-categories per category",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Product-category cardinality",
+      "observed_field": "casefold product_category labels",
+      "observed_value": 8,
+      "expected_or_tolerance": "8 categories expected after case-only normalization",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "User ID negative IDs ~50",
+      "observed_field": "negative_user_id",
+      "observed_value": 0,
+      "expected_or_tolerance": "25-100 expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "User ID NULLs ~2%",
+      "observed_field": "user_id missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "1%-3% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Product ID NULLs ~1%",
+      "observed_field": "product_id missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0.5%-1.5% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Product category NULLs ~0.5%",
+      "observed_field": "product_category missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0.1%-1.0% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Product price NULLs ~3%",
+      "observed_field": "product_price missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "2%-4% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Product price below \u20b9500",
+      "observed_field": "product_price_below_500",
+      "observed_value": 0,
+      "expected_or_tolerance": "Review values below nominal range",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Product price >\u20b9200K outliers",
+      "observed_field": "product_price_over_200000",
+      "observed_value": 0,
+      "expected_or_tolerance": "At least one expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "GST formula consistency",
+      "observed_field": "gst_formula_mismatch_gt_0_01_using_inferred_category_rates",
+      "observed_value": 0,
+      "expected_or_tolerance": "Measured against project-inferred category rates; not statutory advice",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Negative discounts ~96K",
+      "observed_field": "discount_negative",
+      "observed_value": 96664,
+      "expected_or_tolerance": "85K-110K expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Discounts >100% ~96K",
+      "observed_field": "discount_over_100",
+      "observed_value": 96804,
+      "expected_or_tolerance": "85K-110K expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Final-price mismatches ~100K",
+      "observed_field": "final_price_formula_mismatch_gt_0_01",
+      "observed_value": 101530,
+      "expected_or_tolerance": "80K-130K expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Transaction date NULLs ~0.1%",
+      "observed_field": "transaction_date missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0%-0.5% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Payment mode NULLs ~2%",
+      "observed_field": "payment_mode missing %",
+      "observed_value": 16.670935960591134,
+      "expected_or_tolerance": "1%-3% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Order status NULLs ~1%",
+      "observed_field": "order_status missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0.5%-1.5% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Return flag NULLs ~1%",
+      "observed_field": "return_flag missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0.5%-1.5% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Transaction date range 2022-01-01 to 2024-12-31",
+      "observed_field": "transaction_date range",
+      "observed_value": "2022-01-01 to 2024-12-31",
+      "expected_or_tolerance": "Exact range claimed",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Delivery dates missing ~20%",
+      "observed_field": "delivery_date missing %",
+      "observed_value": 19.993842364532018,
+      "expected_or_tolerance": "15%-25% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Delivery days NULLs ~20%",
+      "observed_field": "delivery_days missing %",
+      "observed_value": 19.993842364532018,
+      "expected_or_tolerance": "15%-25% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Delivery before transaction ~40K",
+      "observed_field": "delivery_before_transaction",
+      "observed_value": 32714,
+      "expected_or_tolerance": "30K-50K expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Delivery days recompute from timestamps",
+      "observed_field": "delivery_days_formula_mismatch_gt_0_01",
+      "observed_value": 32714,
+      "expected_or_tolerance": "Mismatch count reported",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Seller/customer rating NULLs ~10%",
+      "observed_field": "seller/customer rating missing %",
+      "observed_value": [
+        10.020344827586207,
+        10.020344827586207
+      ],
+      "expected_or_tolerance": "Each 8%-12% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Customer segment NULLs ~2%",
+      "observed_field": "customer_segment missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "1%-3% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Buyer state NULLs ~1%",
+      "observed_field": "buyer_state missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0.5%-1.5% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "GST NULLs ~2%",
+      "observed_field": "gst_amount missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "1%-3% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Shipping cost NULLs ~1%",
+      "observed_field": "shipping_cost missing %",
+      "observed_value": 1.0037931034482759,
+      "expected_or_tolerance": "0.5%-1.5% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Device type NULLs ~0.5%",
+      "observed_field": "device_type missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0%-1% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Browser type NULLs ~1%",
+      "observed_field": "browser_type missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0%-2% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Has-reviews NULLs ~1%",
+      "observed_field": "has_reviews missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0%-2% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Refund mismatch ~3% on returns",
+      "observed_field": "refund_mismatch_gt_0_01_on_returns",
+      "observed_value": 0,
+      "expected_or_tolerance": "Count reported; no exact tolerance in brief",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Loyalty member NULLs ~5%",
+      "observed_field": "loyalty_member missing %",
+      "observed_value": 33.42236453201971,
+      "expected_or_tolerance": "3%-7% expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Session duration NULLs ~0.5%",
+      "observed_field": "session_duration_min missing %",
+      "observed_value": 0.0,
+      "expected_or_tolerance": "0%-1% expected",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Shipping cost >\u20b9500 ~5K",
+      "observed_field": "shipping_cost_over_500",
+      "observed_value": 0,
+      "expected_or_tolerance": "1K-10K expected",
+      "status": "MISMATCH / REVIEW"
+    },
+    {
+      "description_claim": "Shipping fee vs free-shipping rule",
+      "observed_field": "shipping_zero_when_order_value_under_500",
+      "observed_value": 252888,
+      "expected_or_tolerance": "Potential mismatch count reported; validate shipping rule semantics",
+      "status": "MATCH"
+    },
+    {
+      "description_claim": "Session duration >600 min ~0.1%",
+      "observed_field": "session_over_600",
+      "observed_value": 0,
+      "expected_or_tolerance": "At least one expected",
+      "status": "MISMATCH / REVIEW"
+    }
+  ],
+  "schema_matches_30_expected_fields": true
+}

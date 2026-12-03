@@ -1,0 +1,68 @@
+{
+  "status": "SUCCESS",
+  "started_at": "2026-12-03T14:31:53.170329+05:30",
+  "completed_at": "2026-12-03T14:36:24.231718+05:30",
+  "python_version": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "input": {
+    "path": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\raw\\ecommerce-transactions-raw.csv",
+    "size_bytes": 515319234,
+    "size_mib": 491.45,
+    "column_count": 30,
+    "required_columns_present": true
+  },
+  "outputs": {
+    "cleaned_dataset": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\processed\\ecommerce-transactions-cleaned.csv",
+    "cleaning_profile": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\processed\\cleaning_profile.json",
+    "processed_audits": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\processed",
+    "analysis_tables": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\data\\analysis",
+    "visualizations": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\visualizations",
+    "reports": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\reports",
+    "executed_notebook": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\notebooks\\capstone-eda.ipynb",
+    "metrics": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\metrics.json",
+    "recommendations": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\recommendations.json",
+    "execution_summary": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\execution_summary.json"
+  },
+  "raw_rows": 2030000,
+  "cleaned_rows": 2000000,
+  "duplicate_transaction_ids_removed": 30000,
+  "unique_customers": 481901,
+  "return_rate": 0.1502745,
+  "revenue_incl_gst_total_inr": 11718398872.415798,
+  "validation": {
+    "all_checks_passed": true,
+    "passed": 32,
+    "total": 32
+  },
+  "recommendation_scenarios": 5,
+  "chart_files": 13,
+  "reports": [
+    "reports\\data-cleaning-report.pdf",
+    "reports\\eda-report.pdf",
+    "reports\\executive-summary.pdf"
+  ],
+  "notebook_execution": {
+    "code_cells_executed": 24,
+    "code_cells_total": 24,
+    "output_objects": 87,
+    "html_tables": 48,
+    "embedded_charts": 13,
+    "errors": 0
+  },
+  "stage_runtime_seconds": {
+    "Input validation": 0.002,
+    "Regression tests": 2.08,
+    "Raw data profiling": 25.185,
+    "Cleaning and transformation": 81.671,
+    "Quality validation": 21.39,
+    "EDA and statistical tests": 135.524,
+    "PDF report generation": 1.243,
+    "Notebook restart-and-run-all": 3.116,
+    "Final deliverables validation": 0.799
+  },
+  "total_runtime_seconds": 271.061,
+  "total_runtime_minutes": 4.52,
+  "peak_process_tree_rss_mib": 2516.22,
+  "execution_log": "D:\\EDA-Capstone-Indian-E-Commerce-Transaction-Analysis\\logs\\pipeline-20261203-143153.log",
+  "final_deliverables_check": "PASS"
+}

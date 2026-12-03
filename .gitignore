@@ -1,0 +1,17 @@
+# Source data and large transaction-level exports
+/data/raw/
+/data/processed/ecommerce-transactions-cleaned.csv
+/data/processed/*.csv.gz
+*.parquet
+*.feather
+
+# Local runtime artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated outputs (uncomment if you prefer to version only code)
+# /visualizations/**/*.png

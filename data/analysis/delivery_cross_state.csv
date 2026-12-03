@@ -1,0 +1,3 @@
+cross_state_order,count,mean,median,std,lane_type
+0,144349,9.008839687147123,9.0,3.7530072372798373,Same-state proxy
+1,1423624,8.998805864469832,9.0,3.7407458284331407,Cross-state proxy

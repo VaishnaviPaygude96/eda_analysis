@@ -1,0 +1,31 @@
+column,expected_type,detected_dtype,expected_values_or_range,expected_missingness,missing_rows,missing_pct,min,max,distinct_non_null_values_preview,schema_status
+transaction_id,String / transaction key,str,TXN_-prefixed identifier (example TXN_0000000001),~5%,0,0.0,,,,PRESENT
+user_id,Integer,int64,"10,000–500,000",~2%,0,0.0,10000.0,499999.0,,PRESENT
+product_id,String,str,PID_ identifier,~1%,0,0.0,,,,PRESENT
+product_category,Categorical,str,"8 categories: Electronics, Clothing, Books, Home, Sports, Beauty, Groceries, Furniture",~0.5%,0,0.0,,,Beauty | Books | Clothing | Electronics | Furniture | Groceries | Home | Sports,PRESENT
+sub_category,Categorical,str,Approximately 5 sub-categories per product category,Not specified,0,0.0,,,Accessories | Bedding | Bedroom | Beverages | Comics | Cycling | Decor | Educational | Fiction | Footwear | Fragrances | Furniture | Gym | Hair | Kids | Kitchen | Laptop | Lighting | Living Room | Makeup | Men | Mobile | Non-Fiction | Office | Outdoor | Self-Help | Skincare | Smartwatch | Snacks | Spices,PRESENT
+product_price,Float / INR,float64,"₹500–₹50,000 nominal; >₹200K flagged as outlier",~3%,0,0.0,500.00304453215625,75484.83292022003,,PRESENT
+discount_percent,Numeric / %,int64,-10 to 120 source range; valid after cleaning 0–100,~2%,0,0.0,-10.0,120.0,,PRESENT
+final_price,Float / INR,float64,product_price × (1 - discount_percent / 100),Formula-derived,0,0.0,-13422.872684204101,66330.36590428396,,PRESENT
+quantity,Integer,int64,"1–1,000; >100 rare",0 expected,0,0.0,1.0,11.0,,PRESENT
+transaction_date,Date,str,2022-01-01 to 2024-12-31,~0.1%,0,0.0,,,,PRESENT
+payment_mode,Categorical,str,"COD, UPI, Card, Net Banking, Wallet",~2%,338420,16.670935960591134,,,COD | Card | Net Banking | UPI | Wallet,PRESENT
+order_status,Categorical,str,"Completed, Pending, Cancelled, Returned",~1%,0,0.0,,,Cancelled | Completed | Pending | Returned,PRESENT
+delivery_date,Date,str,Not earlier than transaction_date,~20%,405875,19.993842364532018,,,,PRESENT
+delivery_days,Numeric / days,float64,Date difference; 3–15 days nominal,~20%,405875,19.993842364532018,3.0,15.0,,PRESENT
+return_flag,Binary,int64,0 / 1 (or equivalent Yes / No source encoding),~1%,0,0.0,0.0,1.0,0 | 1,PRESENT
+return_reason,Categorical,str,"Defective, Wrong Item, Quality Issue, Size Mismatch, Changed Mind, Better Price Found",Null on non-returns,1725017,84.97620689655172,,,Better Price Found | Changed Mind | Defective | Quality Issue | Size Mismatch | Wrong Item,PRESENT
+return_date,Date,str,Not earlier than transaction_date,Null on non-returns,1725017,84.97620689655172,,,,PRESENT
+seller_rating,Float / stars,float64,1.0–5.0,~10%,203413,10.020344827586207,1.0,5.0,,PRESENT
+customer_rating,Float / stars,float64,1.0–5.0,~10%,203413,10.020344827586207,1.0,5.0,,PRESENT
+buyer_state,Categorical,str,13 state/region labels,~1%,0,0.0,,,AP | DL | GJ | HR | KA | MH | MP | Others | PN | RJ | TN | UP | WB,PRESENT
+seller_state,Categorical,str,Same state/region domain as buyer_state,Not specified,0,0.0,,,AP | DL | GJ | HR | KA | MH | MP | Others | PN | RJ | TN | UP | WB,PRESENT
+customer_segment,Categorical,str,"Premium, Standard, Basic",~2%,0,0.0,,,Basic | Premium | Standard,PRESENT
+gst_amount,Float / INR,float64,"final_price × quantity × category rate (5%, 12%, 18%)",~2%,0,0.0,-6446.584993815113,40518.44159882787,,PRESENT
+shipping_cost,Float / INR,float64,₹0 for high-value/free-shipping orders; otherwise ₹50–₹200 per brief,~1%,20377,1.0037931034482759,-99.99680582209459,0.0,,PRESENT
+refund_amount,Float / INR,float64,For return_flag=1 only; compare with final_price × quantity,Null on non-returns,1725017,84.97620689655172,-45940.96396255928,225783.75939536007,,PRESENT
+device_type,Categorical,str,"Mobile, Desktop, Tablet",~0.5%,0,0.0,,,Desktop | Mobile | Tablet,PRESENT
+browser_type,Categorical,str,"Chrome, Firefox, Safari, Edge, Opera",~1%,0,0.0,,,Chrome | Edge | Firefox | Opera | Safari,PRESENT
+session_duration_min,Float / minutes,float64,5–500 normal; >600 outlier threshold,~0.5%,0,0.0,9.394045557065067e-06,217.19392787387972,,PRESENT
+has_reviews,Binary,int64,0 / 1,~1%,0,0.0,0.0,1.0,0 | 1,PRESENT
+loyalty_member,Categorical,str,"Yes, No",~5%,678474,33.42236453201971,,,No | Yes,PRESENT

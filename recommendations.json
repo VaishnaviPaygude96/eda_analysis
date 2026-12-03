@@ -1,0 +1,43 @@
+[
+  {
+    "priority": 1,
+    "recommendation": "Prioritize return prevention in Electronics",
+    "evidence": "Electronics has the highest observed return rate (15.15%) and \u20b9211,194,942 cleaned refund value (valid source amounts plus documented fallbacks for invalid/missing returned amounts). Category return differences are not statistically significant; treat this as a pilot candidate, not a proven cause.",
+    "action": "Audit high-return SKUs and sellers, validate product specifications and packaging, and monitor category return rate and refund value weekly.",
+    "illustrative_inr_impact": 21119494.249994844,
+    "impact_label": "\u20b921,119,494 potential avoided cleaned refund value under a 10% reduction scenario; not a forecast."
+  },
+  {
+    "priority": 2,
+    "recommendation": "Shift a controlled share of COD orders to UPI",
+    "evidence": "COD accounts for 334,121 transactions over the three-year dataset, or about 111,374 per year.",
+    "action": "Pilot targeted UPI incentives for repeat customers and higher-COD segments; monitor conversion, cancellations and return guardrails.",
+    "illustrative_inr_impact_low": 1113736.666666667,
+    "illustrative_inr_impact_high": 2227473.333333334,
+    "impact_label": "\u20b91,113,737-\u20b92,227,473 annual avoided handling-cost scenario for shifting 20% of average annual COD volume at \u20b950-\u20b9100 per shifted order."
+  },
+  {
+    "priority": 3,
+    "recommendation": "Run measured growth experiments in the five lowest-revenue states",
+    "evidence": "Lowest-five states by assignment-defined flat-18% revenue are West Bengal, Haryana, Punjab, Rajasthan, Madhya Pradesh; Maharashtra is the largest state.",
+    "action": "Test localized assortment, acquisition and fulfilment interventions in small cohorts; scale only after incremental demand and unit economics are measured.",
+    "illustrative_inr_impact": 129451499.73569332,
+    "impact_label": "\u20b9129,451,500 illustrative incremental revenue at 5% uplift on bottom-five-state revenue; not profit."
+  },
+  {
+    "priority": 4,
+    "recommendation": "Address the Better Price Found cohort in Electronics",
+    "evidence": "6,446 Electronics returns cite Better Price Found. Reason-level refund totals are not exported, so the value estimate uses the category's average cleaned refund amount per return (including documented imputation for invalid/missing returned values).",
+    "action": "Test price-parity checks, competitor monitoring and clearer product-value messaging on the affected SKUs; evaluate the cohort before/after.",
+    "illustrative_inr_impact": 3596350.7142036976,
+    "impact_label": "\u20b93,596,351 estimated avoided refund value under a 10% cohort reduction; category-average refund proxy, not a reason-specific ledger total."
+  },
+  {
+    "priority": 5,
+    "recommendation": "Set a one-percentage-point absolute return-rate reduction pilot target",
+    "evidence": "The observed return rate is 15.03%; the scenario uses the portfolio average cleaned refund amount of \u20b95,571 per returned transaction, including documented fallback values.",
+    "action": "Run controlled return-prevention pilots by category and reason, and track return rate and realized refunds against a holdout group.",
+    "illustrative_inr_impact": 111416877.25547768,
+    "impact_label": "\u20b9111,416,877 estimated avoided refund value for a 1 percentage-point absolute reduction; this portfolio scenario overlaps category-level return scenarios and must not be added to them."
+  }
+]

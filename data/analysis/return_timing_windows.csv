@@ -1,0 +1,5 @@
+return_window,returns,share_of_returns_with_valid_return_date
+0-7 days,53885,0.179288568586154
+8-14 days,75098,0.24986940565431925
+15-30 days,171566,0.5708420257595267
+Over 30 days,0,0.0

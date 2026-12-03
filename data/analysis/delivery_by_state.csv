@@ -1,0 +1,14 @@
+buyer_state,deliveries,avg_delivery_days,median_delivery_days,within_7d_proxy,within_7d_proxy_pct,contractual_on_time_pct,sla_measurement_status
+Andhra Pradesh,125315,9.018090412161353,9.0,0.38285121493835533,38.28512149383553,,Not measurable: promised delivery date/SLA absent
+Delhi,187975,9.002548211198297,9.0,0.3850884426120495,38.50884426120495,,Not measurable: promised delivery date/SLA absent
+Gujarat,125676,8.992130557942646,9.0,0.3864779273687896,38.64779273687896,,Not measurable: promised delivery date/SLA absent
+Haryana,78633,8.995752419467653,9.0,0.3855378784988491,38.553787849884905,,Not measurable: promised delivery date/SLA absent
+Karnataka,157082,8.998376644045784,9.0,0.3845889408079856,38.45889408079856,,Not measurable: promised delivery date/SLA absent
+Madhya Pradesh,47147,9.010371815810126,9.0,0.3837571849746537,38.37571849746537,,Not measurable: promised delivery date/SLA absent
+Maharashtra,234570,8.98482755680607,9.0,0.3869505904420855,38.69505904420855,,Not measurable: promised delivery date/SLA absent
+Others,125152,9.025033559192023,9.0,0.3820394400409102,38.20394400409102,,Not measurable: promised delivery date/SLA absent
+Punjab,62630,8.986204694235989,9.0,0.38527862046942357,38.52786204694236,,Not measurable: promised delivery date/SLA absent
+Rajasthan,47380,8.991346559729843,9.0,0.3855846348670325,38.558463486703246,,Not measurable: promised delivery date/SLA absent
+Tamil Nadu,156656,9.006574915738945,9.0,0.3848623736084159,38.48623736084159,,Not measurable: promised delivery date/SLA absent
+Uttar Pradesh,126004,8.993047839751119,9.0,0.38593219262880546,38.593219262880545,,Not measurable: promised delivery date/SLA absent
+West Bengal,93753,8.994293515940823,9.0,0.38575832240034985,38.575832240034984,,Not measurable: promised delivery date/SLA absent

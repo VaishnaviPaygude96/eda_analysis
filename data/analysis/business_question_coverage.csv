@@ -1,0 +1,45 @@
+question_id,business_question,status,implementation_or_limitation
+A1,Category return-rate ranking,Answered,return_by_category.csv
+A2,Top return reasons by category and share,Answered,return_reasons_by_category.csv
+A3,Return-rate differences by state,Partially measurable,State test is available; urban/rural labels are absent
+A4,Seller rating vs return likelihood,Answered,Point-biserial correlation and rating-band table; ratings include imputed values
+A5,Return timing and 30-day window,Partially measurable,"P80 and within/after-30-day shares are available; optimality requires policy, cost and customer-impact data"
+B1,On-time delivery percentage by state,Not measurable,No promised delivery date or contractual SLA; 7-day proxy is reported separately
+B2,Average delivery days by category,Answered,delivery_by_category.csv
+B3,Distance impact on delivery time,Partially measurable,Same-state vs cross-state proxy only; no distance in kilometres or route data
+B4,Monsoon delivery pattern,Answered,Monsoon vs non-monsoon summary and Mann-Whitney test
+B5,Delivery time vs customer rating,Answered,Pearson correlation on delivered orders
+C1,Payment mode distribution,Answered,Includes Unknown share
+C2,Payment mode adoption by state,Answered,Row-normalized state × payment table
+C3,Payment mode by customer segment,Answered,Row-normalized segment × payment table
+C4,Payment mode by device type,Answered,Row-normalized device × payment table
+C5,Return rate by payment mode,Answered,Payment-specific return rates and chi-square test; Unknown excluded from inferential test
+C6,Annual savings from shifting 20% COD to UPI,Scenario only,Assumes ₹50-₹100 avoided handling cost per shifted order; not measured savings
+D1,Revenue by state,Answered,Primary measure uses the assignment formula final_price × quantity × 1.18; category-specific inferred GST is retained as a comparison
+D2,AOV by state,Answered,Primary AOV uses the flat-18% assignment convention; category-specific inferred GST AOV is retained as a comparison
+D3,Customer count / market penetration by state,Partially measurable,Distinct transacting user IDs are counted; population/addressable market denominator is absent
+D4,Return rate by state,Answered,return_by_state.csv and chi-square
+D5,Drivers of top-state performance,Partially measurable,"State × category revenue mix, ratings and delivery averages are provided; not causal"
+D6,Opportunity states,Exploratory only,"Low-revenue states are surfaced as candidates; demand, population, competition and margin are absent"
+E1,Revenue contribution by category,Answered,"Revenue, rank and share exported"
+E2,Profit margin by category,Not measurable,Cost of goods is absent; pre-COGS contribution proxy is not profit
+E3,Return rate by category,Answered,category_performance.csv and return_by_category.csv
+E4,Customer rating by category,Answered,category_performance.csv
+E5,Average shipping cost by category,Answered with caveat,Cleaned and original nonnegative shipping summaries are exported by category; imputed negative/missing values are separately flagged
+E6,Seasonal trends by category,Partially measurable,Category × calendar-month revenue and returns available; no festival or season-product tags
+F1,AOV by customer segment,Answered,customer_segment_metrics.csv
+F2,Return rate by customer segment,Answered,customer_segment_metrics.csv
+F3,Repeat purchase behavior,Answered,Per-user distinct transaction count and order-frequency distribution
+F4,Historical 3-year CLV by segment,Answered as historical CLV proxy,"Observed revenue per user, not predictive lifetime value"
+F5,Loyalty program and repeat purchase,Partially measurable,User-level repeat rates by observed loyalty label; conflicting Yes/No labels shown as Mixed
+F6,Device preference by segment,Answered,Within-segment transaction shares by device
+G1,Monthly revenue trend for 2022-2024,Answered,Monthly time series retains year and month
+G2,Seasonal peaks / named festivals,Partially measurable,Calendar-month seasonality available; no festival or promotion calendar
+G3,Weekend vs weekday effect,Answered,"Transaction count, revenue and AOV"
+G4,Year-over-year growth,Answered,yearly_performance.csv
+G5,Return seasonality / winter clothing returns,Partially measurable,Category and Clothing subcategory × month returns available; no explicit winter-product tag or season taxonomy
+H1,₹50K+ and ₹500K+ product prices,Partially measurable,Transaction-row thresholds and unique product_id breakdown; product names/catalog still needed to verify realism
+H2,Deliveries over 30 days and reasons,Partially measurable,"Counts by state/category; no carrier, route exception or delay-reason field"
+H3,Sessions over 5h and 10h,Partially measurable,Both thresholds counted; duration alone cannot prove bot traffic
+H4,Zero GST by category,Answered,Raw source zero-GST flags and recalculated positive-taxable-base anomalies
+H5,Negative shipping costs / refund classification,Partially measurable,"Original negative amounts, refund amounts, return flags and states are exported for investigation; no adjustment linkage can confirm they are refunds"

@@ -1,0 +1,9 @@
+product_category,source_negative_rows,source_zero_rows,source_missing_rows,source_over_500_rows,source_valid_nonnegative_mean,source_valid_nonnegative_median,cleaned_shipping_mean
+Beauty,1243,246785,2484,0,0.0,0.0,0.0
+Books,1210,246226,2571,0,0.0,0.0,0.0
+Clothing,1253,246519,2497,0,0.0,0.0,0.0
+Electronics,1242,246106,2499,0,0.0,0.0,0.0
+Furniture,1257,245756,2493,0,0.0,0.0,0.0
+Groceries,1207,246490,2471,0,0.0,0.0,0.0
+Home,1322,245581,2561,0,0.0,0.0,0.0
+Sports,1269,246463,2495,0,0.0,0.0,0.0

@@ -1,0 +1,9 @@
+product_category,raw_rows,zero_gst_rows,zero_gst_pct,inferred_gst_rate,product_price_over_50k_rows,product_price_over_500k_rows,high_price_review
+Beauty,254260,0,0.0,0.18,5,0,"No >₹500,000 source-price records"
+Books,253709,0,0.0,0.05,18,0,"No >₹500,000 source-price records"
+Clothing,253953,0,0.0,0.05,15,0,"No >₹500,000 source-price records"
+Electronics,253602,0,0.0,0.18,14,0,"No >₹500,000 source-price records"
+Furniture,253276,0,0.0,0.18,15,0,"No >₹500,000 source-price records"
+Groceries,253950,0,0.0,0.05,13,0,"No >₹500,000 source-price records"
+Home,253268,0,0.0,0.12,16,0,"No >₹500,000 source-price records"
+Sports,253982,0,0.0,0.18,15,0,"No >₹500,000 source-price records"

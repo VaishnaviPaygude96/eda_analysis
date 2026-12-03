@@ -1,0 +1,17 @@
+quality_issue,raw_source_count,cleaned_source_flag_count,rows_removed_or_repaired_or_flagged,post_cleaning_violation_count,interpretation
+Negative product price,0,0,0,0.0,Removed from cleaned transactions
+Negative source final price,92048,90718,90718,0.0,Repaired; source anomaly flag retained
+Negative discount,96664,95205,95205,0.0,Repaired; source anomaly flag retained
+Discount above 100%,96804,95411,95411,0.0,Repaired; source anomaly flag retained
+Negative shipping cost,10165,10003,10003,0.0,Repaired; source anomaly flag retained
+Zero source GST,0,0,0,0.0,Repaired; source anomaly flag retained
+Negative source GST,92048,90718,90718,0.0,Repaired; source anomaly flag retained
+Delivery before transaction,32714,32210,32210,0.0,Repaired; source anomaly flag retained
+Return date before transaction,0,0,0,0.0,Repaired; source anomaly flag retained
+Negative refund amount,13914,13708,13708,0.0,Repaired; source anomaly flag retained
+Return reason without return flag,0,0,0,0.0,Repaired; source anomaly flag retained
+Return date without return flag,0,0,0,0.0,Repaired; source anomaly flag retained
+Session above 300 minutes,0,0,0,,Removed from cleaned transactions
+Session above 600 minutes,0,0,0,,Removed from cleaned transactions
+"Product price above ₹50,000",111,108,108,,Retained and flagged for review
+"Product price above ₹500,000",0,0,0,,Retained and flagged for review

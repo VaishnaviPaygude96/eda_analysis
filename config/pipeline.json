@@ -1,0 +1,20 @@
+{
+  "paths": {
+    "raw_csv": "data/raw/ecommerce-transactions-raw.csv",
+    "cleaned_csv": "data/processed/ecommerce-transactions-cleaned.csv",
+    "cleaning_profile": "data/processed/cleaning_profile.json",
+    "processed_dir": "data/processed",
+    "notebook": "notebooks/capstone-eda.ipynb",
+    "log_dir": "logs",
+    "execution_summary": "execution_summary.json"
+  },
+  "pipeline": {
+    "chunksize": 100000,
+    "run_regression_tests": true,
+    "execute_notebook": true,
+    "notebook_timeout_seconds": 3600
+  },
+  "runtime": {
+    "resource_sample_interval_seconds": 0.5
+  }
+}
