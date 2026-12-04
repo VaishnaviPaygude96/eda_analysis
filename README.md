@@ -5,7 +5,7 @@
 <p>A reproducible EDA and data-quality workspace for exploring transaction health, returns, regional performance, customer behaviour and revenue trends across Indian e-commerce.</p>
 
 <p>
-  <a href="https://github.com/Er-Ishan-Srivastav/EDA-Capstone-Indian-E-Commerce-Transaction-Analysis/actions/workflows/cleaning-regression.yml"><img src="https://img.shields.io/github/actions/workflow/status/Er-Ishan-Srivastav/EDA-Capstone-Indian-E-Commerce-Transaction-Analysis/cleaning-regression.yml?branch=main&label=CI%20checks&style=for-the-badge" alt="CI checks"></a>
+  <a href="https://github.com/VaishnaviPaygude96/eda_analysis/actions/workflows/cleaning-regression.yml"><img src="https://img.shields.io/github/actions/workflow/status/VaishnaviPaygude96/eda_analysis/cleaning-regression.yml?branch=main&label=CI%20checks&style=for-the-badge" alt="CI checks"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/Notebook-Executed-8A5CF6?style=for-the-badge&logo=jupyter&logoColor=white" alt="Executed notebook">
   <img src="https://img.shields.io/badge/Pipeline-Reproducible-16A34A?style=for-the-badge" alt="Reproducible pipeline">
@@ -201,8 +201,8 @@ See [execution_summary.json](execution_summary.json) for the recorded run metada
 
 ### 1. Clone the repository
 
-<pre><code>git clone https://github.com/Er-Ishan-Srivastav/EDA-Capstone-Indian-E-Commerce-Transaction-Analysis.git
-cd EDA-Capstone-Indian-E-Commerce-Transaction-Analysis</code></pre>
+<pre><code>git clone https://github.com/VaishnaviPaygude96/eda_analysis.git
+cd eda_analysis</code></pre>
 
 ### 2. Create an environment and install dependencies
 
@@ -347,5 +347,6 @@ The raw source CSV and large cleaned transaction-level export are intentionally 
 
 <div align="center">
   <p><strong>Built as a reproducible analytics deliverable — not just a collection of charts.</strong></p>
-  <sub>Indian E-Commerce Transaction Analysis · EDA Capstone</sub>
+  <sub>Indian E-Commerce Transaction Analysis · EDA Capstone</sub><br>
+  <sub>Maintained by <a href="https://github.com/VaishnaviPaygude96">@VaishnaviPaygude96</a></sub>
 </div>
